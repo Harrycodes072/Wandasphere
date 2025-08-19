@@ -1,0 +1,285 @@
+/* Base earthy tones */
+:root {
+    --earth-brown: #5c4430;
+    --sand: #d8c3a5;
+    --cream: #f2f1eb;
+    --dark-brown: #3e2f21;
+    --accent: #a47148;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--dark-brown);
+}
+
+.hello {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .background-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+  
+  .overlay {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    z-index: 1;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #fdd835;
+  }
+
+  
+  
+  
+  .hero-text {
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: 60px;
+  }
+  
+  .hero-text h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+  }
+  
+  .hero-text p {
+    font-size: 1.3em;
+    margin-bottom: 25px;
+  }
+  
+  .btn {
+    padding: 12px 30px;
+    background: #fdd835;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  
+  .btn:hover {
+    background: #fff176;
+  }
+
+  .hello-text {
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: 60px;
+  }
+  
+  .hello-text h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+  }
+  
+  .hello-text p {
+    font-size: 1.3em;
+    margin-bottom: 25px;
+  }
+  
+  .btn {
+    padding: 12px 30px;
+    background: #fdd835;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+header {
+    background-color: var(--earth-brown);
+    color: white;
+    padding: 1rem 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.hero {
+    background: url('https://source.unsplash.com/1600x600/?nature,travel') no-repeat center center/cover;
+    color: black;
+    text-align: center;
+    padding: 6rem 2rem;
+    position: relative;
+}
+
+.hero::after {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(191, 116, 41, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+
+.btn {
+    background-color: var(--accent);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--earth-brown);
+}
+
+.section {
+    padding: 4rem 2rem;
+    background-color: rgba(191, 116, 41, 0.5);
+    color: #000;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+    padding: 1rem;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.testimonials {
+    background-color: var(--sand);
+}
+
+.testimonial {
+    font-style: italic;
+}
+
+
+footer {
+  background-color:rgba(191, 116, 41, 0.5);
+  padding: 40px 20px 20px;
+  color: #ccc;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container > div {
+  flex: 1 1 300px;
+  margin: 20px;
+}
+
+.footer-container h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-container p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.social-icons a {
+  color: #ccc;
+  font-size: 20px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fdd835;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+  font-size: 14px;
+  margin-top: 20px;
+}
+@media (max-width: 768px){
+  .hello{
+    /* display: none; */
+  }
+}
+
+    
+

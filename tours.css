@@ -1,0 +1,43 @@
+section{
+    padding: 20px;
+    background-color: #5c4430;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 00 10px (0,0,0,0.1);
+}
+
+.tours{
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.tours img{
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.tours .ok{
+    padding-right: 100px;
+}
+
+button{
+    background-color: rgba(191, 116, 41, 0.5);
+    color:white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: #27ae60;
+}
+@media (max-width: 768px){
+    .tours img{
+      width: 100%;
+    }
+  }
